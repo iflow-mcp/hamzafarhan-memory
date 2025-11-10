@@ -1,7 +1,7 @@
 [project]
-name = "memory"
+name = "iflow-mcp-memory"
 version = "0.1.0"
-description = "Add your description here"
+description = "A knowledge-graph-based memory system for AI agents that enables persistent information storage between conversations"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
@@ -12,3 +12,9 @@ dependencies = [
     "pydantic-ai>=0.1.11",
     "python-dotenv>=1.1.0",
 ]
+
+[project.scripts]
+memory-mcp = "memory_mcp:main"
+
+[tool.setuptools]
+py-modules = ["memory_mcp", "memory_tools"]
